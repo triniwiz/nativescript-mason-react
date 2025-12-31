@@ -5,18 +5,21 @@
   "private": true,
   "dependencies": {
     "@nativescript/core": "~9.0.0",
+    "@triniwiz/nativescript-masonkit": "beta",
     "react": "^18.2.0",
     "react-nativescript": "^5.0.0",
     "react-nativescript-navigation": "^5.0.0"
   },
   "devDependencies": {
+    "@nativescript/android": "9.0.1",
     "@nativescript/types": "~9.0.0",
     "@nativescript/webpack": "~5.0.28",
     "@types/react": "npm:types-react-without-jsx-intrinsics@^18.0.17",
     "typescript": "~5.4.0"
   },
   "scripts": {
-    "type-check": "tsc --noEmit"
+    "type-check": "tsc --noEmit",
+     "postinstall": "patch-package"
   },
   "overrides": {
     "@nativescript/core": "~9.0.0"

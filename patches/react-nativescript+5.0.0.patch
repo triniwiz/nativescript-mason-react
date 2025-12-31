@@ -1,0 +1,13 @@
+diff --git a/node_modules/react-nativescript/dist/client/HostConfig.js b/node_modules/react-nativescript/dist/client/HostConfig.js
+index 18e847f..9a28c60 100644
+--- a/node_modules/react-nativescript/dist/client/HostConfig.js
++++ b/node_modules/react-nativescript/dist/client/HostConfig.js
+@@ -66,7 +66,7 @@ const hostConfig = {
+          *
+          * We could address this by enforcing a magic string at the front of the type, but it's not ideal.
+          */
+-        const isInAParentText = type === "label" || type === "textView" || type === "textField" || type === "button";
++        const isInAParentText = type === "label" || type === "textView" || type === "textField" || type === "button" || type  === "sbutton" || type === "sspan" || type  === "div";
+         /**
+          * We'll allow Span to support text nodes despite not extending TextBase.
+          * @see https://github.com/shirakaba/react-nativescript/issues/53#issuecomment-612834141

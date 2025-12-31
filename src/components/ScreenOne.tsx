@@ -32,6 +32,12 @@ export function ScreenOne({ navigation }: ScreenOneProps) {
             >
                 Go to next screen
             </button>
+              <button
+                style={styles.button}
+                onTap={() => navigation.navigate("GridOne", { message: "Hello, world!" })}
+            >
+                Go to grid screen
+            </button>
         </flexboxLayout>
     );
 }

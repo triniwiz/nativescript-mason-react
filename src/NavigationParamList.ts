@@ -6,4 +6,5 @@ export type MainStackParamList = {
   Two: {
     message: string;
   };
+  GridOne?: {};
 };
