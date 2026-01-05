@@ -11,6 +11,7 @@ import {
   H4,
   P,
   Span,
+  Input
 } from "@triniwiz/nativescript-masonkit/web";
 import { Button, Img, View, Br} from "@triniwiz/nativescript-masonkit";
 
@@ -38,6 +39,7 @@ ReactNativeScript.registerElement("h4", () => H4 as never);
 ReactNativeScript.registerElement("code", () => Code as never);
 ReactNativeScript.registerElement("sbutton", () => Button as never);
 ReactNativeScript.registerElement("br", () => Br as never);
+ReactNativeScript.registerElement("input", () => Input as never);
 
 ReactNativeScript.start(React.createElement(MainStack, {}, null));
 

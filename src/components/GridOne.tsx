@@ -85,7 +85,7 @@ const styles = StyleSheet.create({
       "header   header"
       "sidebar  content"
       "sidebar2 sidebar2"
-      "footer   footer"`
+      "footer   footer";`
   },
   box: {
     backgroundColor: "#444",

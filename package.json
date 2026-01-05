@@ -15,11 +15,12 @@
     "@nativescript/types": "~9.0.0",
     "@nativescript/webpack": "~5.0.28",
     "@types/react": "npm:types-react-without-jsx-intrinsics@^18.0.17",
+    "patch-package": "^8.0.1",
     "typescript": "~5.4.0"
   },
   "scripts": {
     "type-check": "tsc --noEmit",
-     "postinstall": "patch-package"
+    "postinstall": "patch-package"
   },
   "overrides": {
     "@nativescript/core": "~9.0.0"
